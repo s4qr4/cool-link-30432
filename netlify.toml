@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://ubiquitous-zabaione-855754.netlify.app/:splat"
+  status = 200
+  force = true
